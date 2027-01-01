@@ -43,3 +43,23 @@ build/
 
 # md2html temporary measurement files (only left behind with MD2HTML_KEEP_TEMP=1)
 .md2html-*.html
+/.claude/skills/
+/scratch/
+/worktrees/
+/development/
+/.claude/settings.json
+/.claude/settings.local.json
+
+# OS・エディタ・ログ・秘密情報
+desktop.ini
+*.swp
+*~
+.idea/
+!.env.example
+
+# Node.js
+coverage/
+*.tsbuildinfo
+.eslintcache
+npm-debug.log*
+pnpm-debug.log*
